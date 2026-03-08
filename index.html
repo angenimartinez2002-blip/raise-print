@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raise Print</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Raise Print</h1>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="creador.html">Creador</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="inicio" class="banner">
+  <h2>Bienvenido a Raise Print</h2>
+  <p>Textiles y objetos personalizados con estilo y calidad</p>
+  <div class="botones-principales">
+    <button class="btn azul" onclick="scrollToSection('productos')">Ver productos</button>
+    <button class="btn rojo" onclick="scrollToSection('comentarios')">Comentarios</button>
+    <button class="btn amarillo" onclick="scrollToSection('contacto')">Contacto</button>
+    <button class="btn negro" onclick="window.location.href='creador.html'">Creador</button>
+  </div>
+</section>
+
+<section id="comentarios">
+  <h2>Comentarios de clientes</h2>
+  <div id="comentarios-clientes"></div>
+  <textarea id="nuevoComentario" placeholder="Escribe tu comentario"></textarea>
+  <button onclick="agregarComentario()">Enviar</button>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <a class="whatsapp" href="https://wa.me/8498611862" target="_blank">Enviar WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Raise Print</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

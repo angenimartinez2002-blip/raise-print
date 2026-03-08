@@ -1,0 +1,90 @@
+body{
+  margin:0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  scroll-behavior:smooth;
+}
+header{
+  background:black;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:15px;
+}
+nav a{
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+}
+.banner{
+  height:70vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.btn{
+  padding:15px 30px;
+  margin:10px;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+  color:black;
+  border-radius:8px;
+  transition:0.3s;
+}
+.azul:hover{background:#00AEEF;color:white;}
+.rojo:hover{background:#FF2D00;color:white;}
+.amarillo:hover{background:#FFDD00;color:black;}
+.negro:hover{background:#000;color:white;}
+.productos{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+  padding:20px;
+}
+.producto{
+  background:#111;
+  padding:15px;
+  border-radius:10px;
+  width:200px;
+  transition:0.4s;
+  text-align:center;
+}
+.producto img{
+  width:100%;
+  border-radius:8px;
+}
+textarea{
+  width:80%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:5px;
+}
+.whatsapp{
+  display:inline-block;
+  padding:15px 25px;
+  background:#25D366;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  margin:10px;
+}
+.foto{
+  width:200px;
+  border-radius:50%;
+  margin:15px 0;
+}
+footer{
+  background:black;
+  text-align:center;
+  padding:20px;
+}

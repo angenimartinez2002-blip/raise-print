@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos - Raise Print</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+
+<header>
+  <h1>Raise Print</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="creador.html">Creador</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="productos">
+  <h2>Productos</h2>
+  <div class="productos">
+    <!-- 15 productos funcionales -->
+    <div class="producto">
+      <img src="imagenescamiseta1.png" alt="Camiseta personalizada">
+      <h3>Camiseta personalizada</h3>
+      <p>$RD 750-1</p>
+      <button onclick="agregarCarrito('Camiseta personalizada',750)">Agregar al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="imagenestaza1.png" alt="Taza Personalizada">
+      <h3>Taza Personalizada</h3>
+      <p>$RD 350-1</p>
+      <button onclick="agregarCarrito('Taza Personalizada',350)">Agregar al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="imagenesgorra1.png" alt="Gorra Personalizada">
+      <h3>Gorra Personalizada</h3>
+      <p>$RD 600-1</p>
+      <button onclick="agregarCarrito('Gorra Personalizada',600)">Agregar al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="imageneshoodie1.png" alt="Hoodie Logo">
+      <h3>Hoodie Logo</h3>
+      <p>$RD 1,500-1</p>
+      <button onclick="agregarCarrito('Hoodie Logo',1500)">Agregar al carrito</button>
+    </div>
+    
+    <!-- Repite hasta 15 productos -->
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Raise Print</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
